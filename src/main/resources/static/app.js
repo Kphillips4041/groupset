@@ -84,6 +84,7 @@ function clearJoinError() {
 }
 
 function showGame(game) {
+    $("#welcome-panel").hide();
     $("#game-id").text(game.gameId);
     $("#lobby-panel").show();
     updatePlayerList(game.players);
@@ -128,6 +129,7 @@ function resetGame() {
     isGameCreator = false;
     currentGameId = null;
     $("#game-status").hide().text("");
+    $("#welcome-panel").show();
     $("#lobby-panel").hide();
     $("#game-id").text("");
     $("#player-list").empty();
